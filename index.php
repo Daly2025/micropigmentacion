@@ -43,8 +43,7 @@ $pageTitle = "Inicio - Micropigmentación Capilar";
                     <a href="#" class="cta-button-hero">RESERVAR CITA</a>
                 </div>
                 <div class="hero-right-text">
-                    <h2>ESPECIALIDAD EN</h2>
-                    <h1>BELLEZA</h1>
+                    <h1>APUNTATE AL CAMBIO</h1>
                 </div>
             </div>
         </section>

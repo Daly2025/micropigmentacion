@@ -155,15 +155,13 @@ header nav ul li a:hover {
     text-align: center;
     color: #555;
     background-color: rgba(210, 210, 210, 0.7);
-}
-
-.hero-right-text h2 {
-    font-size: 2em;
-    font-weight: normal;
+    display: flex; /* Use flexbox to center */
+    align-items: center; /* Center vertically */
+    justify-content: center; /* Center horizontally */
 }
 
 .hero-right-text h1 {
-    font-size: 4em;
+    font-size: 3em; /* Adjusted font size */
     font-weight: bold;
 }
 
