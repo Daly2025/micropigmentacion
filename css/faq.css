@@ -1,21 +1,72 @@
 /* FAQ Page Specific Styles */
 .faq-section {
-    padding: 40px 0;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
 }
 
 .faq-section h1 {
     text-align: center;
     margin-bottom: 40px;
+    color: #333;
+    font-size: 2.5em;
 }
 
 .faq-item {
-    background-color: #fff;
-    margin-bottom: 20px;
-    padding: 20px;
-    border-radius: 5px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
 }
 
-.faq-item h3 {
-    margin-bottom: 10px;
+.accordion {
+    background-color: #fff;
+    color: #333;
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    position: relative;
+}
+
+.accordion:hover, .accordion.active {
+    background-color: #f9f9f9;
+}
+
+.accordion::after {
+    content: '+';
+    font-size: 1.5em;
+    color: #777;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: transform 0.3s ease;
+}
+
+.accordion.active::after {
+    content: "−";
+    transform: translateY(-50%) rotate(45deg);
+    transform: translateY(-50%);
+}
+
+.panel {
+    padding: 0 18px;
+    background-color: white;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+
+.panel p {
+    padding: 15px 0;
+    margin: 0;
+    color: #555;
+    line-height: 1.6;
 }

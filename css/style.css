@@ -7,35 +7,42 @@
 
 body {
     font-family: 'Montserrat', sans-serif;
-    background-color: #EAEAEA; /* A light grey similar to the image */
+    margin: 0;
+    padding: 0;
+    background-color: #A9A9A9; /* Grey background color */
     color: #333;
+    overflow: hidden; /* This will hide the scrollbar */
 }
 
-.container {
-    width: 90%;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-/* Header & Navigation */
 header {
-    background-color: #EAEAEA;
-    padding: 20px 0;
-    border-bottom: 1px solid #ccc;
-}
-
-header .container {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-between; /* Esto alinea los elementos a los extremos */
     align-items: center;
+    padding: 20px 50px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
-.logo img {
-    height: 50px; /* Adjust as needed */
+header .logo a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 24px;
 }
 
-nav ul {
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 30px; /* Ajusta el espacio entre el menú y el botón */
+}
+
+header nav {
+    /* Los estilos anteriores aquí ya no son necesarios */
+}
+
+header nav ul {
     list-style: none;
+    margin: 0;
     display: flex;
 }
 
@@ -66,60 +73,96 @@ nav ul li a {
     background-color: #f0f0f0;
 }
 
+header nav ul li a:hover {
+    color: #000;
+}
+
+.cta-button {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px; /* Botón más redondeado */
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+.cta-button:hover {
+    background-color: #4d4d4d;
+    transform: scale(1.05); /* Efecto de crecimiento al pasar el ratón */
+}
+
 /* Hero Section */
 .hero {
-    background-image: url('../images/hero-bg.jpg'); /* You need to add a background image */
+    background-image: url('../images/woman-red-dress.jpg'); /* Background image */
     background-size: cover;
-    background-position: center right;
-    min-height: 80vh;
-    color: white;
+    background-position: center;
+    min-height: calc(100vh - 80px);
     display: flex;
     align-items: center;
+    justify-content: center; /* Center the container */
 }
 
-.hero .container {
+.hero-container {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.hero-content {
     background-color: rgba(255, 255, 255, 0.9);
+    border: 1px solid #ccc;
+}
+
+.hero-left {
     padding: 40px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
+    gap: 30px;
+    border-right: 1px solid #ccc;
 }
 
 .social-icons {
-    margin-bottom: 20px;
+    display: flex;
+    gap: 15px;
 }
 
 .social-icons a img {
-    height: 24px;
-    margin: 0 10px;
-    /* You will need to find/create these icons */
+    height: 30px;
+    transition: transform 0.2s;
 }
 
-.btn-secondary {
+.social-icons a:hover img {
+    transform: scale(1.1);
+}
+
+.cta-button-hero {
     background-color: #d0d0d0;
     color: #333;
-    border: none;
+    padding: 15px 40px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    border: 1px solid #bbb;
 }
 
-.hero-text {
-    background-color: rgba(210, 210, 210, 0.9);
-    padding: 60px;
+.cta-button-hero:hover {
+    background-color: #b0b0b0;
+    color: #000;
+}
+
+.hero-right-text {
+    padding: 60px 80px;
     text-align: center;
-    color: #fff;
+    color: #555;
+    background-color: rgba(210, 210, 210, 0.7);
 }
 
-.hero-text h1 {
+.hero-right-text h2 {
     font-size: 2em;
     font-weight: normal;
 }
 
-.hero-text h2 {
+.hero-right-text h1 {
     font-size: 4em;
     font-weight: bold;
 }
