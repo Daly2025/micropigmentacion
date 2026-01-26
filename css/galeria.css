@@ -1,0 +1,35 @@
+/* Estilos para la página de Galería */
+
+.gallery-content {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.gallery-content h1 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.carousel-container {
+    position: relative;
+    width: 80%; /* Ajusta el ancho según sea necesario */
+    max-width: 900px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos básicos para el carrusel (se necesitará JavaScript para la funcionalidad) */
+.carousel-container p {
+    padding: 50px;
+    font-size: 1.2em;
+    color: #666;
+}
+
+/* Puedes añadir más estilos para las imágenes del carrusel, botones de navegación, etc. */

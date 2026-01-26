@@ -22,9 +22,9 @@
                 <ul>
                     <li><a href="index.php">INICIO</a></li>
                     <li><a href="nosotros.php">NOSOTROS</a></li>
-                    <li><a href="#galeria">GALERIA</a></li>
+                    <li><a href="galeria.php">GALERIA</a></li>
                     <li><a href="faq.php">PREGUNTAS FRECUENTES</a></li>
-                    <li><a href="#contacto">CONTACTO</a></li>
+                    <li><a href="contacto.php">CONTACTO</a></li>
                 </ul>
             </nav>
             <div class="header-cta">
