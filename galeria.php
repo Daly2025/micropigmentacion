@@ -12,9 +12,7 @@
 <body>
     <header>
         <nav>
-            <div class="logo">
-                <img src="img/logo.jpg" alt="Logo de Micropigmentación">
-            </div>
+            <!-- Se ha eliminado el div con el logo según tu solicitud -->
             <ul>
                 <li><a href="index.php">Inicio</a></li>
                 <li><a href="nosotros.php">Nosotros</a></li>
