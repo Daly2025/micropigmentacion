@@ -18,7 +18,10 @@
         <div class="logo">
             <a href="index.php">deBustos</a>
         </div>
-        <div class="header-right">
+        <button class="hamburger-btn" aria-label="Abrir menú">
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="header-right mobile-menu">
             <nav>
                 <ul>
                     <li><a href="index.php">INICIO</a></li>
@@ -47,5 +50,10 @@
         </section>
     </main>
    
+<script>
+document.querySelector('.hamburger-btn').addEventListener('click', function() {
+    document.querySelector('.mobile-menu').classList.toggle('active');
+});
+</script>
 </body>
 </html>
