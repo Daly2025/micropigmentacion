@@ -11,6 +11,7 @@ $pageTitle = "Sobre Nosotros - Micropigmentación Capilar";
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
     <header>
@@ -20,6 +21,7 @@ $pageTitle = "Sobre Nosotros - Micropigmentación Capilar";
         <div class="header-right">
             <nav>
                 <ul>
+                    <li><a href="index.php">INICIO</a></li>
                     <li><a href="nosotros.php">NOSOTROS</a></li>
                     <li><a href="#galeria">GALERIA</a></li>
                     <li><a href="faq.php">PREGUNTAS FRECUENTES</a></li>
@@ -35,7 +37,7 @@ $pageTitle = "Sobre Nosotros - Micropigmentación Capilar";
     <main class="container-nosotros">
         <section class="about-us-content">
             <h1>Sobre Nosotros</h1>
-            <img src="img/micro.jpg" alt="Micropigmentación Capilar" class="about-us-image">
+            <img src="img/periodico.jpg" alt="Micropigmentación Capilar" class="about-us-image">
             <p>deBustos Micropigmentación te ofrece una solución personalizada y no invasiva a la alopecia, buscando siempre un resultado 100% natural.</p>
             <p>Con un firme compromiso hacia la calidad y satisfacción del cliente, utiliza los mejores productos y técnicas de última generación para que parezca tu propio pelo.</p>
             <p>Consulta todas tus dudas y apúntate al cambio.</p>
@@ -43,6 +45,11 @@ $pageTitle = "Sobre Nosotros - Micropigmentación Capilar";
             <p>En continuo crecimiento, buscando siempre mejorar con las técnicas actuales y cumpliendo las normativas de la UE.</p>
             <p>El compromiso es siempre la total y absoluta satisfacción del cliente.</p>
             <p>Pertenecemos a la Asociación Española de Micropigmentación, centrados en la calidad, buscando siempre la continua formación para garantizar el mejor resultado posible para los clientes.</p>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            </div>
         </section>
     </main>
 
