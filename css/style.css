@@ -13,8 +13,7 @@ body {
     padding: 0;
     background-color: #A9A9A9; /* Grey background color */
     color: #333;
-    /* Removed overflow: hidden; to prevent content from being cut off, but now we need to ensure content fits */
-    overflow: hidden; /* Explicitly hide the scrollbar */
+    /* Eliminado overflow: hidden para permitir desplazamiento en faq.php */
 }
 
 header {
@@ -324,11 +323,13 @@ nav a:hover {
         display: none;
         flex-direction: column;
         position: absolute;
-        top: 60px;
+        top: 80px; /* Ajustado a altura real del header */
         right: 0;
-        background-color: #000;
+        background-color: #fff; /* Fondo visible con enlaces */
         width: 100%;
         padding: 20px 0;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        z-index: 1000;
     }
 
     .main-nav.active {
@@ -337,10 +338,21 @@ nav a:hover {
 
     .main-nav ul {
         flex-direction: column;
+        gap: 15px;
+        width: 100%;
+        text-align: center;
     }
 
     .main-nav li {
         margin: 10px 0;
+        width: 100%;
+    }
+
+    .header-right {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        width: 100%;
     }
 }
 
