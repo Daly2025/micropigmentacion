@@ -11,16 +11,18 @@
 </head>
 <body>
     <header>
-        <nav>
-            <!-- Se ha eliminado el div con el logo según tu solicitud -->
-            <ul>
-                <li><a href="index.php">Inicio</a></li>
-                <li><a href="nosotros.php">Nosotros</a></li>
-                <li><a href="galeria.php">Galería</a></li>
-                <li><a href="faq.php">Preguntas Frecuentes</a></li>
-                <li><a href="contacto.php">Contacto</a></li>
-            </ul>
-        </nav>
+        <div class="header-right">
+            <button class="hamburger-btn" aria-label="Abrir menú móvil"><i class="fas fa-bars"></i></button>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.php">Inicio</a></li>
+                    <li><a href="nosotros.php">Nosotros</a></li>
+                    <li><a href="galeria.php">Galería</a></li>
+                    <li><a href="faq.php">Preguntas Frecuentes</a></li>
+                    <li><a href="contacto.php">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
@@ -79,6 +81,14 @@
         lightbox.addEventListener('click', (e) => {
             if (e.target === lightbox) closeLightbox();
         });
+        // Agregar lógica de alternancia del menú móvil
+        const hamburgerBtn = document.querySelector('.hamburger-btn');
+        const mainNav = document.querySelector('.main-nav');
+        hamburgerBtn.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+        });
     </script>
 </body>
 </html>
+
+The existing `style.css` already handles responsive display (hides hamburger on desktop, shows on ≤768px). Save the changes, clear your browser cache, and test the mobile view of `galeria.php`.

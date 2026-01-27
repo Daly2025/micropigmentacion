@@ -18,7 +18,11 @@
             <a href="index.php">deBustos</a>
         </div>
         <div class="header-right">
-            <nav>
+            <!-- Botón de hamburguesa móvil-exclusivo -->
+            <button class="hamburger-menu" aria-label="Toggle navigation">
+                <span class="hamburger-icon"></span>
+            </button>
+            <nav class="main-nav">
                 <ul>
                     <li><a href="index.php">INICIO</a></li>
                     <li><a href="nosotros.php">NOSOTROS</a></li>
@@ -116,3 +120,13 @@
 
 </body>
 </html>
+
+<!-- Lógica JS del menú al final del cuerpo -->
+<script>
+const hamburgerButton = document.querySelector('.hamburger-menu');
+const mainNav = document.querySelector('.main-nav');
+hamburgerButton.addEventListener('click', () => {
+    mainNav.classList.toggle('active');
+    hamburgerButton.classList.toggle('active');
+});
+</script>

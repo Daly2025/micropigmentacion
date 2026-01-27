@@ -18,11 +18,11 @@
         <div class="logo">
             <a href="index.php">deBustos</a>
         </div>
-        <button class="hamburger-btn" aria-label="Abrir menú">
-            <i class="fas fa-bars"></i>
-        </button>
-        <div class="header-right mobile-menu">
-            <nav>
+        <div class="header-right">
+            <button class="hamburger-menu" aria-label="Toggle navigation">
+                <span class="hamburger-icon"></span>
+            </button>
+            <nav class="main-nav">
                 <ul>
                     <li><a href="index.php">INICIO</a></li>
                     <li><a href="nosotros.php">NOSOTROS</a></li>
@@ -30,10 +30,10 @@
                     <li><a href="faq.php">PREGUNTAS FRECUENTES</a></li>
                     <li><a href="contacto.php">CONTACTO</a></li>
                 </ul>
+                <div class="header-cta">
+                    <a href="https://api.whatsapp.com/send?phone=34617788518&text=Hola%2C%20vengo%20de%20la%20web%2C%20quisiera" class="cta-button" target="_blank">RESERVAR CITA</a>
+                </div>
             </nav>
-            <div class="header-cta">
-                <a href="https://api.whatsapp.com/send?phone=34617788518&text=Hola%2C%20vengo%20de%20la%20web%2C%20quisiera" class="cta-button" target="_blank">RESERVAR CITA</a>
-            </div>
         </div>
     </header>
     <main>
@@ -49,10 +49,13 @@
             </div>
         </section>
     </main>
-   
+<!-- Añade la lógica JS del menú al final del cuerpo -->
 <script>
-document.querySelector('.hamburger-btn').addEventListener('click', function() {
-    document.querySelector('.mobile-menu').classList.toggle('active');
+const hamburgerButton = document.querySelector('.hamburger-menu');
+const mainNav = document.querySelector('.main-nav');
+hamburgerButton.addEventListener('click', () => {
+    mainNav.classList.toggle('active');
+    hamburgerButton.classList.toggle('active');
 });
 </script>
 </body>
