@@ -33,10 +33,10 @@ $pageTitle = "Inicio - Micropigmentación Capilar";
                     <li><a href="faq.php">PREGUNTAS FRECUENTES</a></li>
                     <li><a href="contacto.php">CONTACTO</a></li>
                 </ul>
-                <div class="header-cta">
-                    <a href="https://api.whatsapp.com/send?phone=34617788518&text=Hola%2C%20vengo%20de%20la%20web%2C%20quisiera" class="cta-button" target="_blank">RESERVAR CITA</a>
-                </div>
             </nav>
+            <div class="header-cta">
+                <a href="https://api.whatsapp.com/send?phone=34617788518&text=Hola%2C%20vengo%20de%20la%20web%2C%20quisiera" class="cta-button" target="_blank">RESERVAR CITA</a>
+            </div>
         </div>
     </header>
 
